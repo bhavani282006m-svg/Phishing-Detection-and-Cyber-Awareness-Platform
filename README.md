@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # PhishGuard
 
 PhishGuard is a defensive, educational phishing-awareness platform. URL and message analyses use explainable deterministic rules; submitted URLs are parsed as text and are never visited. Results are signals to review, not a guarantee of safety.
@@ -26,3 +27,6 @@ Run backend tests with `cd backend; npm test` and create a frontend production b
 - Reputation lookup and external AI classification are not configured or claimed.
 
 See [backend/README.md](./backend/README.md) and [frontend/README.md](./frontend/README.md) for API, environment, and run details.
+=======
+# Phishing-Detection-and-Cyber-Awareness-Platform
+>>>>>>> ca3154af3bed0ea77ba265e67e21dfec64e6fccc
